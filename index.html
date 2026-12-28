@@ -298,6 +298,43 @@
 <style>
 .plan4-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.plan4-grid label label{display:block;font-size:13px;color:var(--muted);margin:12px 0 6px}.plan4-grid select select,.plan4-grid input{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--text);font:inherit}.plan4-list{padding-left:22px;color:var(--muted);font-size:14px}.plan4-list li{margin:10px 0}.plan4-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.plan4-grid .card .card{min-width:0}.plan4-status{min-height:24px;color:var(--orange2);font-size:13px}@media(max-width:700px){.plan4-grid{grid-template-columns:1fr}.plan4-actions .btn{width:100%}}
 </style>
+  <style id="jaaabo-holiday-2027">
+/* Jaaabo — праздничное оформление 2027. Изолировано от основных стилей. */
+.jj-ny-greeting{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 18px;font-size:12px;line-height:1.4;color:#f5ddbe}
+.jj-ny-greeting[hidden]{display:none}
+.jj-ny-greeting-copy{display:inline-flex;align-items:center;gap:8px;font-weight:650;letter-spacing:.015em}
+.jj-ny-star{color:#ffd799;font-size:17px;line-height:1}
+.jj-ny-toggle{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(255,215,153,.22);color:#c6c8c8;background:#181b1c;border-radius:20px;padding:7px 10px;font:inherit;cursor:pointer;min-height:36px}
+.jj-ny-toggle:hover,.jj-ny-toggle:focus-visible{border-color:#ffd799;color:#fff}
+.jj-ny-toggle:focus-visible{outline:2px solid #ffd799;outline-offset:3px}
+.jj-ny-toggle::before{content:"";width:6px;height:6px;background:#a4a8aa;border-radius:50%}
+.jj-ny-toggle[aria-pressed=true]::before{background:#a7e4c4;box-shadow:0 0 8px #a7e4c4}
+.jj-ny-active .hero{position:relative;background:radial-gradient(ellipse at 86% 30%,rgba(113,169,196,.12),transparent 55%),radial-gradient(ellipse at 18% 0%,rgba(255,184,102,.08),transparent 60%)}
+.jj-ny-active .hero .orb{background:radial-gradient(circle,rgba(255,174,104,.19),rgba(108,158,188,.09) 44%,transparent 73%)}
+.jj-ny-active .dashboard{border-color:rgba(255,221,174,.30);box-shadow:0 24px 80px #0009,0 0 48px rgba(255,165,92,.09)}
+.jj-ny-active .hero .eyebrow{border-color:rgba(255,211,148,.33)}
+.jj-ny-active .features .card:hover,.jj-ny-active .price-card:hover{border-color:rgba(255,211,148,.48);box-shadow:0 10px 38px rgba(255,148,70,.09)}
+.jj-ny-active .topbar{border-bottom-color:rgba(255,215,153,.19)}
+.jj-ny-active .topbar .logo{position:relative}
+.jj-ny-active .topbar .logo::before{content:"";position:absolute;pointer-events:none;left:-5px;top:-7px;width:24px;height:14px;background:linear-gradient(145deg,#fa8070,#d84339);border-radius:95% 16% 12% 12%;border-bottom:4px solid #f6f7f5;transform:rotate(-19deg);filter:drop-shadow(0 2px 3px #0006)}
+.jj-ny-active .topbar .logo::after{content:"";position:absolute;pointer-events:none;left:15px;top:-10px;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 4px #fff8}
+.jj-ny-garland{display:none;pointer-events:none;position:absolute;inset:auto 0 -12px;height:17px;padding:0 3vw;justify-content:space-between;align-items:flex-start;z-index:-1}
+.jj-ny-active .jj-ny-garland{display:flex}
+.jj-ny-bulb{width:7px;height:10px;border-radius:50% 50% 45% 45%;background:var(--bulb);color:var(--bulb);box-shadow:0 0 8px currentColor,0 0 17px currentColor;position:relative;animation:jj-ny-twinkle 3s var(--delay) ease-in-out infinite alternate}
+.jj-ny-bulb::before{content:"";position:absolute;left:2px;top:-3px;width:3px;height:4px;background:#6c716a;border-radius:1px}
+.jj-ny-bulb:nth-child(3n){margin-top:3px}
+@keyframes jj-ny-twinkle{0%,20%{opacity:.55}100%{opacity:1}}
+.jj-ny-snow{display:none;position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:11}
+.jj-ny-active .jj-ny-snow{display:block}
+.jj-ny-flake{position:absolute;top:-18px;left:var(--x);width:var(--size);height:var(--size);border-radius:50%;background:#e8f5ff;box-shadow:0 0 5px #dfedff80;opacity:var(--opacity);animation:jj-ny-fall var(--duration) var(--delay) linear infinite;will-change:transform}
+@keyframes jj-ny-fall{0%{transform:translate3d(0,-18px,0)}45%{transform:translate3d(var(--drift),48vh,0)}100%{transform:translate3d(calc(var(--drift) * .35),calc(100vh + 36px),0)}}
+.jj-ny-burst{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:2}
+.jj-ny-burst i{position:absolute;top:var(--by);left:var(--bx);width:4px;height:4px;border-radius:50%;background:var(--spark);box-shadow:0 0 7px var(--spark);opacity:0;animation:jj-ny-spark 1.65s var(--delay) ease-out forwards}
+@keyframes jj-ny-spark{0%{opacity:0;transform:translate(0,0) scale(.1)}12%{opacity:.95}65%{opacity:.8}100%{transform:translate(var(--dx),var(--dy)) scale(.25);opacity:0}}
+.jj-ny-paused .jj-ny-flake,.jj-ny-paused .jj-ny-bulb{animation-play-state:paused}
+@media(max-width:820px){.jj-ny-active .navlinks.open{z-index:2}.jj-ny-bulb:nth-child(even){display:none}.jj-ny-greeting{gap:8px;margin-bottom:14px}.jj-ny-toggle{min-height:44px}}
+@media(prefers-reduced-motion:reduce){.jj-ny-active .jj-ny-snow,.jj-ny-burst{display:none}.jj-ny-bulb{animation:none;opacity:.85}}
+  </style>
 </head>
 <body>
   <!-- Яндекс Метрика: noscript размещён сразу после body -->
@@ -700,6 +737,82 @@ document.querySelectorAll('[data-preview]').forEach(b=>b.addEventListener('click
 </script>
 <script>
 (()=>{const $=id=>document.getElementById(id);const type=$('plan4-type'),name=$('plan4-name'),goal=$('plan4-goal'),material=$('plan4-material');const stages=[['Согласовать структуру и содержание сайта','Подготовить дизайн и мобильную версию','Настроить контакты и способ получения заявок','Проверить сайт и согласовать публикацию'],['Описать текущий процесс и сценарии','Согласовать функции и необходимые интеграции','Разработать и проверить решение','Согласовать запуск и обслуживание'],['Проверить текущий проект','Согласовать перечень изменений','Внести изменения и протестировать','Передать результат']];function render(){ $('plan4-title').textContent=type.value+(name.value.trim()?' · '+name.value.trim():''); const list=$('plan4-list');list.replaceChildren();const tasks=[ 'Уточнить задачу: '+goal.value, 'Материалы: '+material.value,...stages[type.selectedIndex===3?1:type.selectedIndex]];tasks.forEach(t=>{const li=document.createElement('li');li.textContent=t;list.append(li)});return $('plan4-title').textContent+'\n'+tasks.map((t,i)=>(i+1)+'. '+t).join('\n');} [type,name,goal,material].forEach(el=>el.addEventListener('input',render));render();$('plan4-calc').addEventListener('click',()=>{const service=$('jj-service'),description=$('jj-goal');service.selectedIndex=type.selectedIndex===3?5:type.selectedIndex;service.dispatchEvent(new Event('change'));const text=render();if(!description.value.includes(text))description.value+=(description.value.trim()?'\n\n':'')+text;description.dispatchEvent(new Event('input'));location.hash='calculator';description.focus({preventScroll:true});});$('plan4-download').addEventListener('click',()=>{const u=URL.createObjectURL(new Blob([render()+'\n\nПредварительный план Jaaabo. Стоимость и сроки согласуются отдельно.'],{type:'text/plain;charset=utf-8'}));const a=document.createElement('a');a.href=u;a.download='jaaabo-project-plan.txt';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);$('plan4-status').textContent='План подготовлен к скачиванию.';});})();
+</script>
+<script id="jaaabo-holiday-2027-script">
+(() => {
+  'use strict';
+  const start = Date.parse('2026-12-24T00:00:00+03:00');
+  const end = Date.parse('2027-01-15T00:00:00+03:00');
+  const now = Date.now();
+  if (now < start || now >= end) return;
+  const hero = document.querySelector('.hero');
+  const copy = document.querySelector('.hero-grid > div:first-child');
+  const topbar = document.querySelector('.topbar');
+  const visual = document.querySelector('.hero-visual');
+  if (!hero || !copy || !topbar) return;
+  const storageKey = 'jaaabo-holiday-2027';
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const narrow = window.matchMedia('(max-width: 820px)');
+  const palette = ['#ffd296','#ff965c','#a9e3cb','#b2ddfc','#ffe9c2'];
+  let enabled = true;
+  try { enabled = localStorage.getItem(storageKey) !== 'off'; } catch (_) {}
+  const make = (tag, cls) => {const e=document.createElement(tag);e.className=cls;return e;};
+  const greeting = make('div','jj-ny-greeting');
+  const message = make('span','jj-ny-greeting-copy');
+  const star = make('span','jj-ny-star');star.textContent='✦';star.setAttribute('aria-hidden','true');
+  message.append(star, document.createTextNode(now < Date.parse('2027-01-01T00:00:00+03:00') ? 'С наступающим 2027 годом!' : 'С Новым 2027 годом!'));
+  const toggle = make('button','jj-ny-toggle');toggle.type='button';toggle.textContent='Праздничные эффекты';toggle.setAttribute('aria-pressed','false');
+  greeting.append(message,toggle);copy.prepend(greeting);
+  const bulbs=make('div','jj-ny-garland');bulbs.setAttribute('aria-hidden','true');
+  for(let i=0;i<34;i++){const bulb=make('i','jj-ny-bulb');bulb.style.setProperty('--bulb',palette[i%palette.length]);bulb.style.setProperty('--delay',(-i*.37)+'s');bulbs.append(bulb);}
+  topbar.append(bulbs);
+  const snow=make('div','jj-ny-snow');snow.setAttribute('aria-hidden','true');document.body.append(snow);
+  let burst=null;
+  function snowflakes(){
+    snow.replaceChildren();
+    if(!enabled || reduced.matches)return;
+    const count=narrow.matches?16:36;
+    for(let i=0;i<count;i++){
+      const flake=make('i','jj-ny-flake');
+      const duration=12+Math.random()*17;
+      flake.style.setProperty('--x',((i+Math.random())/count*100)+'%');
+      flake.style.setProperty('--size',(1.5+Math.random()*3)+'px');
+      flake.style.setProperty('--opacity',(.22+Math.random()*.37).toFixed(2));
+      flake.style.setProperty('--duration',duration+'s');
+      flake.style.setProperty('--delay',(-Math.random()*duration)+'s');
+      flake.style.setProperty('--drift',(-45+Math.random()*90)+'px');
+      snow.append(flake);
+    }
+  }
+  function stopBurst(){if(burst){burst.remove();burst=null;}}
+  function celebrate(){
+    if(!enabled || reduced.matches || !visual || document.hidden)return;
+    try{if(sessionStorage.getItem(storageKey+'-spark'))return;sessionStorage.setItem(storageKey+'-spark','1');}catch(_){}
+    burst=make('div','jj-ny-burst');burst.setAttribute('aria-hidden','true');
+    const layer=burst;
+    for(let group=0;group<2;group++){
+      const count=narrow.matches?10:17;
+      for(let i=0;i<count;i++){
+        const spark=make('i','');
+        const angle=i/count*Math.PI*2;
+        const radius=(narrow.matches?32:50)+Math.random()*30;
+        spark.style.setProperty('--bx',group?'18%':'80%');
+        spark.style.setProperty('--by',group?'75%':'15%');
+        spark.style.setProperty('--dx',(Math.cos(angle)*radius)+'px');
+        spark.style.setProperty('--dy',(Math.sin(angle)*radius)+'px');
+        spark.style.setProperty('--delay',(group*.42+.2)+'s');
+        spark.style.setProperty('--spark',palette[i%palette.length]);layer.append(spark);
+      }
+    }
+    visual.append(layer);window.setTimeout(()=>{if(burst===layer)stopBurst();else layer.remove();},2600);
+  }
+  function render(){document.body.classList.toggle('jj-ny-active',enabled);toggle.setAttribute('aria-pressed',String(enabled));snowflakes();if(!enabled||reduced.matches)stopBurst();}
+  toggle.addEventListener('click',()=>{enabled=!enabled;try{localStorage.setItem(storageKey,enabled?'on':'off');}catch(_){}render();});
+  const watch=(m,fn)=>{if(m.addEventListener)m.addEventListener('change',fn);else if(m.addListener)m.addListener(fn);};
+  watch(reduced,render);watch(narrow,snowflakes);
+  document.addEventListener('visibilitychange',()=>{document.body.classList.toggle('jj-ny-paused',document.hidden);if(document.hidden)stopBurst();});
+  render();celebrate();
+})();
 </script>
 </body>
 </html>
