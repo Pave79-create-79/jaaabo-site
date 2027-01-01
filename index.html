@@ -305,7 +305,17 @@
 <script defer src="motion.js"></script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@700&display=swap"><link rel="stylesheet" href="swiss.css">
 <style id="jj-hidden-sections">#demos[hidden],#process[hidden],#guarantee[hidden],#calculator[hidden],#faq[hidden]{display:none!important}</style>
-</head>
+<style id="jj-clean-layout">
+.hero .hero-buttons>.btn{font-size:20px!important;padding:20px 34px!important;min-height:64px;border-radius:8px!important}
+#about .features>.card{grid-template-columns:64px minmax(0,1fr) 48px!important;gap:20px!important;align-items:center!important}
+#about .features>.card h3{font-size:clamp(22px,2.4vw,34px)!important;margin:0!important}
+#about .features>.card .solution-link{font-size:28px!important;justify-self:end}
+.navlinks a{font-size:17px!important;font-weight:600!important;padding:10px 16px!important;border-radius:7px;transition:background .2s,color .2s}
+.navlinks a:hover,.navlinks a:focus-visible{background:#e1e9e3;color:#0e5c46!important}
+@media(min-width:951px){.navlinks{gap:12px!important}.nav-actions .menu-toggle{display:none!important}}
+@media(max-width:950px){.navlinks.open{background:#f4f4f2!important;color:#16181d!important}.navlinks a{font-size:17px!important}}
+@media(max-width:600px){#about .features>.card{grid-template-columns:36px minmax(0,1fr) 30px!important;gap:10px!important}.hero .hero-buttons>.btn{width:100%;font-size:18px!important}}
+</style></head>
 <body>
   <!-- Яндекс Метрика: noscript размещён сразу после body -->
   <noscript><div><img src="https://mc.yandex.ru/watch/114655793" style="position:absolute;left:-9999px" alt=""></div></noscript>
@@ -332,24 +342,14 @@
     <section class="section" id="about"><div class="container">
       <div class="section-head reveal"><h2>Чем я <span class="gradient">помогаю бизнесу.</span></h2></div>
       <div class="features">
-        <article class="card reveal"><div class="iconbox">01</div><h3>Сайты и лендинги</h3><p>Лендинги и каталоги с мобильной версией и приёмом заявок.</p><a class="solution-link" href="services/sites.html" aria-label="Подробнее об услуге">→</a></article>
-        <article class="card reveal"><div class="iconbox">02</div><h3>Telegram и MAX-боты</h3><p>Запись клиентов, заявки, уведомления и ответы на вопросы.</p><a class="solution-link" href="services/bots.html" aria-label="Подробнее об услуге">→</a></article>
-        <article class="card reveal"><div class="iconbox">03</div><h3>Автоматизация и парсинг</h3><p>Сбор данных, отчёты, таблицы и интеграции без ручной рутины.</p><a class="solution-link" href="services/automation.html" aria-label="Подробнее об услуге">→</a></article>
-        <article class="card reveal"><div class="iconbox">04</div><h3>Интернет-маркетинг</h3><p>SEO, Яндекс Метрика, подготовка к рекламе и улучшение конверсии сайта. Помогаю привлекать клиентов и отслеживать заявки.</p><a class="solution-link" href="services/advertising.html" aria-label="Подробнее об интернет-маркетинге">→</a></article>
+        <article class="card reveal"><div class="iconbox">01</div><h3>Сайты и лендинги</h3><a class="solution-link" href="services/sites.html" aria-label="Подробнее об услуге">→</a></article>
+        <article class="card reveal"><div class="iconbox">02</div><h3>Telegram и MAX-боты</h3><a class="solution-link" href="services/bots.html" aria-label="Подробнее об услуге">→</a></article>
+        <article class="card reveal"><div class="iconbox">03</div><h3>Автоматизация и парсинг</h3><a class="solution-link" href="services/automation.html" aria-label="Подробнее об услуге">→</a></article>
+        <article class="card reveal"><div class="iconbox">04</div><h3>Интернет-маркетинг</h3><a class="solution-link" href="services/advertising.html" aria-label="Подробнее об интернет-маркетинге">→</a></article>
       </div>
     </div></section>
 
-    <section class="section use-cases" id="solutions"><div class="container">
-      <div class="section-head reveal"><h2>Что можно <span class="gradient">сделать для вас.</span></h2></div>
-      <div class="features">
-        <article class="card reveal"><h3>Рестораны и кафе</h3><p>Сайт заведения, электронное меню, QR-коды, информация о банкетах и контакты.</p><a class="solution-link" href="services/restaurants.html">Решение для ресторанов →</a></article>
-        <article class="card reveal"><h3>Ремонт, мебель и услуги</h3><p>Портфолио работ, каталог, калькулятор и запросы на консультацию.</p><a class="solution-link" href="services/furniture.html">Мебель на заказ →</a> <a class="solution-link" href="services/repair.html">Ремонт и строительство →</a></article>
-        <article class="card reveal"><h3>Автосервисы</h3><p>Услуги, ориентиры стоимости, примеры работ и запись на обслуживание.</p><a class="solution-link" href="services/autoservice.html">Решение для СТО →</a></article>
-        <article class="card reveal"><h3>Салоны красоты</h3><p>Услуги, цены, работы мастеров и удобная запись.</p><a class="solution-link" href="services/beauty.html">Решение для салонов →</a></article>
-        <article class="card reveal"><h3>Сайт для рекламы</h3><p>Посадочная страница, приём заявок и измерение источников перехода.</p><a class="solution-link" href="services/advertising.html">Подготовка к продвижению →</a></article>
-        <article class="card reveal"><h3>Малый бизнес</h3><p>Приём обращений, боты, сбор данных, отчёты и автоматизация рутины.</p><a class="solution-link" href="services/automation.html">Автоматизация бизнеса →</a></article>
-      </div>
-    </div></section>
+    
 
     
 
