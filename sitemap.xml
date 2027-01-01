@@ -1,39 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://jaaabo.ru/</loc>
-  </url>
-  <url>
-    <loc>https://jaaabo.ru/services/sites.html</loc>
-  </url>
-  <url>
-    <loc>https://jaaabo.ru/services/bots.html</loc>
-  </url>
-  <url>
-    <loc>https://jaaabo.ru/services/automation.html</loc>
-  </url>
-  <url>
-    <loc>https://jaaabo.ru/services/restaurants.html</loc>
-  </url>
-  <url>
-    <loc>https://jaaabo.ru/services/beauty.html</loc>
-  </url>
-  <url>
-    <loc>https://jaaabo.ru/services/autoservice.html</loc>
-  </url>
-  <url>
-    <loc>https://jaaabo.ru/services/furniture.html</loc>
-  </url>
-  <url>
-    <loc>https://jaaabo.ru/services/repair.html</loc>
-  </url>
-  <url>
-    <loc>https://jaaabo.ru/services/advertising.html</loc>
-  </url>
+  <url><loc>https://jaaabo.ru/</loc></url>
   <url><loc>https://jaaabo.ru/blog/</loc></url>
-  <url><loc>https://jaaabo.ru/blog/stoimost-saita.html</loc></url>
-  <url><loc>https://jaaabo.ru/blog/zakazat-lending.html</loc></url>
-  <url><loc>https://jaaabo.ru/blog/telegram-bot.html</loc></url>
-  <url><loc>https://jaaabo.ru/blog/max-bot.html</loc></url>
   <url><loc>https://jaaabo.ru/blog/avtomatizaciya.html</loc></url>
+  <url><loc>https://jaaabo.ru/blog/max-bot.html</loc></url>
+  <url><loc>https://jaaabo.ru/blog/stoimost-saita.html</loc></url>
+  <url><loc>https://jaaabo.ru/blog/telegram-bot.html</loc></url>
+  <url><loc>https://jaaabo.ru/blog/zakazat-lending.html</loc></url>
+  <url><loc>https://jaaabo.ru/services/</loc></url>
+  <url><loc>https://jaaabo.ru/services/advertising.html</loc></url>
+  <url><loc>https://jaaabo.ru/services/automation.html</loc></url>
+  <url><loc>https://jaaabo.ru/services/autoservice.html</loc></url>
+  <url><loc>https://jaaabo.ru/services/beauty.html</loc></url>
+  <url><loc>https://jaaabo.ru/services/bots.html</loc></url>
+  <url><loc>https://jaaabo.ru/services/furniture.html</loc></url>
+  <url><loc>https://jaaabo.ru/services/landing.html</loc></url>
+  <url><loc>https://jaaabo.ru/services/max-bots.html</loc></url>
+  <url><loc>https://jaaabo.ru/services/repair.html</loc></url>
+  <url><loc>https://jaaabo.ru/services/restaurants.html</loc></url>
+  <url><loc>https://jaaabo.ru/services/sites.html</loc></url>
 </urlset>
